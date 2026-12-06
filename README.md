@@ -8,6 +8,7 @@ sans master : l'agent TuxFleet récupère ce dépôt puis lance `salt-call --loc
 | Chemin | Rôle |
 |---|---|
 | `salt/top.sls` | Point d'entrée : quels états pour quels postes |
+| `salt/pkgs/` | Paquets de base : `curl` |
 | `salt/locale/` | Langue du système : `fr_FR.UTF-8` |
 | `salt/timezone/` | Fuseau horaire : `Pacific/Noumea` |
 
