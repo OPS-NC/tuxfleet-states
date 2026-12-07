@@ -8,7 +8,8 @@ sans master : l'agent TuxFleet récupère ce dépôt puis lance `salt-call --loc
 | Chemin | Rôle |
 |---|---|
 | `salt/top.sls` | Point d'entrée : quels états pour quels postes |
-| `salt/pkgs/` | Paquets de base : `curl` |
+| `salt/pkgs/` | Paquets de base : `curl`, `git` ; `snapd` sur Ubuntu seulement (`pkgs/snapd.sls`) |
+| `salt/snaps/` | Applications snap, sur Ubuntu seulement : `yq` |
 | `salt/locale/` | Langue du système : `fr_FR.UTF-8` |
 | `salt/timezone/` | Fuseau horaire : `Pacific/Noumea` |
 
@@ -36,6 +37,7 @@ sudo salt-call --local --file-root "$PWD/salt" state.apply
 
 ## Règles
 
-- Tout état doit être idempotent et fonctionner sur Ubuntu LTS, Debian et Arch.
+- Tout état doit être idempotent et fonctionner sur Ubuntu LTS, Debian et Arch ; un état
+  propre à une distribution se garde par une condition sur les grains et ne déclare rien ailleurs.
 - Un commit sur `main` devient applicable sur tout le parc : relire avant de fusionner.
 - Aucun secret, aucun nom de poste, aucune adresse interne.
