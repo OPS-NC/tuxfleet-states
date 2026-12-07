@@ -12,6 +12,12 @@ sans master : l'agent TuxFleet récupère ce dépôt puis lance `salt-call --loc
 | `salt/snaps/` | Applications snap, sur Ubuntu seulement : `yq` |
 | `salt/locale/` | Langue du système : `fr_FR.UTF-8` |
 | `salt/timezone/` | Fuseau horaire : `Pacific/Noumea` |
+| `salt/mise/` | mise, gestionnaire de versions d'outils (dépôt officiel via `extrepo` sur Debian et Ubuntu, dépôt `extra` sur Arch) |
+| `salt/nodejs/` | Node.js LTS installé avec mise pour tous les comptes, sur les postes du groupe `Developer` seulement |
+
+Ciblage par groupe : l'agent TuxFleet écrit les groupes TuxFleet du poste dans le grain
+`groups` (une liste). Un état peut viser un groupe dans `top.sls` avec `match: grain`
+(par exemple `'groups:Developer'`) ; les postes hors du groupe ne reçoivent rien.
 
 Convention : les états sont sous `salt/` (racine de fichiers Salt). Un dossier `pillar/`
 pourra accueillir des données, **jamais de secret** : ce dépôt est public.
