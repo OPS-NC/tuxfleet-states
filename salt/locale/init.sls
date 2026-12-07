@@ -1,4 +1,5 @@
 # Langue du système : français, UTF-8.
+
 # Identifiants distincts du nom de la locale : un requisite « locale: fr_FR.UTF-8 »
 # désignerait aussi l'état locale.system (même nom) et formerait une boucle.
 
