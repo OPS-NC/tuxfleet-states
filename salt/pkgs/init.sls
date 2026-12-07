@@ -3,3 +3,4 @@ paquets_de_base:
   pkg.installed:
     - pkgs:
       - curl
+      - git
