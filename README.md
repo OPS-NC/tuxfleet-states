@@ -15,6 +15,14 @@ sans master : l'agent TuxFleet récupère ce dépôt puis lance `salt-call --loc
 Convention : les états sont sous `salt/` (racine de fichiers Salt). Un dossier `pillar/`
 pourra accueillir des données, **jamais de secret** : ce dépôt est public.
 
+## Commentaires
+
+TuxFleet décrit ces états sur sa page « Mise en conformité » à partir des commentaires :
+
+- le premier bloc de commentaires d'un fichier `.sls` est la description de l'état ;
+- le bloc de commentaires placé juste au-dessus d'une déclaration (sans ligne vide) la décrit ;
+- une note technique se sépare de la description par une ligne vide.
+
 ## Essayer à la main
 
 ```sh
