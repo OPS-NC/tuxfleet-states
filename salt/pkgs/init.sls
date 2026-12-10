@@ -9,3 +9,4 @@ paquets_de_base:
     - pkgs:
       - curl
       - git
+      - htop
