@@ -1,6 +1,7 @@
-# Snap : gestionnaire de paquets snap, sur Ubuntu seulement.
+# Snap : gestionnaire de paquets snap, sur Ubuntu seulement. Appliqué à aucun poste.
 
-# Debian et Arch ne reçoivent rien : ce fichier ne déclare alors aucun état.
+# Retiré de top.sls et de pkgs : seul l'état snaps l'inclut. Debian et Arch ne reçoivent
+# rien : ce fichier ne déclare alors aucun état.
 
 {% if grains['os'] == 'Ubuntu' %}
 # Le paquet « snapd » fournit le service et la commande snap.

@@ -2,7 +2,6 @@
 base:
   '*':
     - pkgs
-    - snaps
     - locale
     - timezone
   # Postes du groupe TuxFleet « Developer » seulement.

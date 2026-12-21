@@ -8,8 +8,8 @@ sans master : l'agent TuxFleet récupère ce dépôt puis lance `salt-call --loc
 | Chemin | Rôle |
 |---|---|
 | `salt/top.sls` | Point d'entrée : quels états pour quels postes |
-| `salt/pkgs/` | Paquets de base : `curl`, `git` ; `snapd` sur Ubuntu seulement (`pkgs/snapd.sls`) |
-| `salt/snaps/` | Applications snap, sur Ubuntu seulement : `yq` |
+| `salt/pkgs/` | Paquets de base : `curl`, `git`, `htop` |
+| `salt/snaps/` | Applications snap (`yq`) et `snapd` (`pkgs/snapd.sls`), sur Ubuntu : **appliqué à aucun poste** (absent de `top.sls`) |
 | `salt/locale/` | Langue du système : `fr_FR.UTF-8` |
 | `salt/timezone/` | Fuseau horaire : `Pacific/Noumea` |
 | `salt/mise/` | mise, gestionnaire de versions d'outils (dépôt officiel via `extrepo` sur Debian et Ubuntu, dépôt `extra` sur Arch) |
